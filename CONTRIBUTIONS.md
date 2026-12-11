@@ -7,7 +7,7 @@ Audio source and audio output. The purpose is to load an audio file configuratio
 sound playback through the system speakers when the AR logic detects a valid marker, acting
 as the foundation for the synthesizer’s sound.
 ## Which Files:
-Main.ccp
+main.ccp
 ## PR/Commit
 4d3952d
 ## How it was tested:
@@ -17,9 +17,16 @@ plays the sound.
 
 Assigntment 2:
 ## What you have done:
+Optimized real-time video processing performance by eliminating repeated 
+dynamic memory allocations on the heap within the primary camera
+frame loop (while(true)).
 ## Which Files:
+main.cpp
 ## PR/Commit
+bf73011
 ## How it was tested:
+I moved the vectors outside the camera loop and used ‘.reserve()’ and ‘.clear()’. Now
+the program reuses the same memory for every frame instead of constantly creating new memory
 
 ## Edvard Cedell
 Assignment 1:
