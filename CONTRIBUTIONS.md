@@ -62,7 +62,6 @@ Improved the integration between OpenCV marker detection and the AudioOutput com
 main.cpp
 ## PR/Commit
 #10
-
 https://github.com/Piggelino/C-Project/pull/7
 
 https://github.com/Piggelino/C-Project/pull/8
