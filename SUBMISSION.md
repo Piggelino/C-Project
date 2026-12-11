@@ -22,4 +22,4 @@ The camera of the computer and a sheet of paper with an object drawn on it. Open
 The sounde does not work after a certain time. After about 5 minutes, the sound does not work. The corners of the object are recognized as long as the marker does not rotate more then 90 degree. 
 
 ## Presentation date and time:
-6/11 10:30
+9/12 15:00
