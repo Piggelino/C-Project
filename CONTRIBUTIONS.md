@@ -31,15 +31,27 @@ the program reuses the same memory for every frame instead of constantly creatin
 ## Edvard Cedell
 Assignment 1:
 ## What you have done:
+Corner detection and conture detection. Corner cordinates are printed and detected new pipeline for finding rectangles 1. grayscale creats a difrent feed 2. find contures find connected areas 3. shapes are simplefied 4. rectangles are detected if it is a convex shape with 4 corners 5. cornersubprix simplefies the cordinates and the found is displayed in green with draw countours. 
+The goal is to get a value of the area of the shape and that is still not implemented. The recognition for the marker has also not been implemented jet so there are still randome 4 cornor shapes that are marked.
 ## Which Files:
+main.cpp
 ## PR/Commit
+https://github.com/Piggelino/C-Project/pull/4
 ## How it was tested:
+shapes are drawn out with green on the camera feed and the coordinates for each corner are printed.
 
 Assigntment 2:
 ## What you have done:
+Marker recognition. The camera now checks the png and compares it with convex shapes in the camera feed. The liometations now are that the camera still draws some shapes that are not the marker. 
+
 ## Which Files:
+:Main.cpp and marker.png
 ## PR/Commit
+https://github.com/Piggelino/C-Project/commit/58f56b6f092c3ab40e96dcf8f20bf222a8777481 
+Commit 58f56b6
+
 ## How it was tested:
+Tries recognize a square that was not the marker and compared it with the acctual marker to see if it only recognised the acctual marker.
 
 ## Sara Malmros
 Assigntment 1:
