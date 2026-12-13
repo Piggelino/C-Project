@@ -85,12 +85,29 @@ Visual debugging and before-and-after comparisons were performed. The Isolated M
 ## Marwan Warsame
 Assigntment 1:
 ## What you have done:
+Implemented the DistanceEstimator component to estimate the relative proximity of a detected marker based on its pixel area. The square root of the area is used to calculate a proximity value between 0.0 and 1.0, categorized as FAR, MEDIUM or CLOSE. Integrated the component into the camera pipeline and displayed the measurements on the camera feed.
+
+Further implemented horizontal marker position estimation, terminal debugging output and initial automated tests for the DistanceEstimator component.
 ## Which Files:
+DistanceEstimator.hpp, main.cpp, test_distance.cpp
 ## PR/Commit
+d0d0707, f1622b6, 84dfd81, 39df46c
 ## How it was tested:
+The project was built using CMake and tested by moving a square marker closer to and farther from the webcam and observing the proximity and pixel area. Automated assertions were also implemented to test proximity calculations, boundary values, distance categories and horizontal center calculation.
 
 Assigntment 2:
 ## What you have done:
+Implemented the original MarkerTemplateMatcher component to improve Hiro marker recognition using template matching, perspective correction, image normalization and rotation handling. Integrated pattern verification into the camera pipeline to reduce incorrect marker detections.
+
+Also implemented 33 automated test cases for DistanceEstimator, CornerDetector, MarkerTemplateMatcher, AudioSource and AudioOutput, and configured CMake to build separate test executables. Identified a corner-ordering bug affecting markers rotated by 45 degrees.
+
 ## Which Files:
+MarkerTemplateMatcher.hpp, main.cpp, CMakeLists.txt, tests/DistanceEstimatorTest.cpp, tests/CornerDetectorTest.cpp, tests/MarkerTemplateMatcherTest.cpp, tests/AudioSourceTest.cpp, tests/AudioOutputTest.cpp
 ## PR/Commit
+f33469a, a847867, a058efb, d4b66f8, efc5d4f, 91d1c9b, e6de525
+
+Tests integrated into main through commit 37c622b.
 ## How it was tested:
+Marker recognition was tested using the webcam by comparing the Hiro marker against other objects. Recognition improved after adjusting the cropping of the reference image.
+
+All five component test executables were built and executed separately. During the original testing phase, 32 out of 33 test cases passed, with the failing test identifying the 45-degree corner-ordering bug. Audio playback was also manually verified.
